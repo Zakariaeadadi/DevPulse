@@ -1,0 +1,27 @@
+
+# Secrets et variables d'environnement
+.env
+.env.*
+
+# Autoriser le modèle de configuration sans secrets
+!.env.example
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# React / Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
